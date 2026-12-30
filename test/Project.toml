@@ -14,5 +14,6 @@ projects = ["items/functionality", "items/static_analysis"]
 
 
 [compat]
+Pkg = "1.12"
 Test = "1.11"
 TestItemRunner = "1.3.2"
